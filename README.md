@@ -11,7 +11,8 @@ the same data until you take a new one.
 
 ## Use it
 
-Requires an orc that can send a credential as a query parameter (layerai/orc#55).
+Requires orc 0.7.0 or later, which can send a credential as a query parameter. An older orc ignores
+that and sends the token as a header, which Sensor Tower does not document accepting.
 
 ```yaml
 # project.yaml
