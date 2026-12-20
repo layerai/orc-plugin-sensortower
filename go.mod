@@ -2,7 +2,7 @@ module github.com/layerai/orc-plugin-sensortower
 
 go 1.27.4
 
-require github.com/layerai/orc/sdk v0.7.0
+require github.com/layerai/orc/sdk v0.9.0
 
 require (
 	cloud.google.com/go/compute/metadata v0.3.0 // indirect
@@ -34,7 +34,7 @@ require (
 	github.com/jackc/pgservicefile v0.0.0-20240606120523-5a60cdf6a761 // indirect
 	github.com/jackc/pgx/v5 v5.13.0 // indirect
 	github.com/jackc/puddle/v2 v2.2.3 // indirect
-	github.com/layerai/orc v0.7.0 // indirect
+	github.com/layerai/orc v0.13.0 // indirect
 	github.com/spf13/cobra v1.10.2 // indirect
 	github.com/spf13/pflag v1.0.10 // indirect
 	github.com/tetratelabs/wabin v0.0.0-20230304001439-f6f874872834 // indirect
